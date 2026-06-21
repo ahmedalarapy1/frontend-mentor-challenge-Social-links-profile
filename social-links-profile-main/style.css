@@ -1,0 +1,168 @@
+:root{
+--Green: hsl(75, 94%, 57%);
+--White: hsl(0, 0%, 100%);  
+--Grey-700: hsl(0, 0%, 20%);   
+--Grey-800: hsl(0, 0%, 12%);     
+--Grey-900: hsl(0, 0%, 8%); 
+--F-s-p: 14px  
+}
+@font-face {
+    font-family: 'Inter-VariableFont';
+    src: url('./assets/fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Inter-Bold';
+    src: url('./assets/fonts/static/Inter-Bold.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Inter-Regular';
+    src: url('./assets/fonts/static/Inter-Regular.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-SemiBold';
+    src: url('./assets/fonts/static/Inter-SemiBold.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+/* 
+================my shorthand reference================
+var(--Green) 
+var(--White)
+var(--F-s-p)
+var(--Grey-700)
+var(--Grey-800)
+var(--Grey-900)
+font-family: 'Inter-VariableFont';
+font-family: 'Inter-Bold';
+font-family: 'Inter-SemiBold';
+font-family: 'Inter-Regular';
+}
+*/
+*{
+    box-sizing: border-box;
+}
+p{
+    font-size:var(--F-s-p)
+}
+body{
+    background-color:var(--Grey-900);
+    color: var(--White);
+    height:97vh;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    align-items:center;
+    justify-content:space-evenly;
+}
+/* profile card and social media  */
+.profile-card{
+    background-color: var(--Grey-800);
+    max-width:350px;
+       display: inline-flex;
+    flex-direction:column;
+    /* gap:1rem; */
+    align-items:center;
+    justify-content:space-evenly;
+    border-radius:10px;
+    padding: 0.5rem;
+
+
+}
+/* profile image */
+.profile-img{
+    border-radius:50%;
+}
+.profile-img img{
+    border-radius:50%;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile-info h1{
+    font-weight:900;
+    margin: 0px;
+}
+.profile-info{
+    font-family:'Inter-VariableFont';
+    display:flex;
+    flex-direction:column;
+    list-style:none;
+    align-items:center;
+    justify-content:space-evenly;
+    padding: 0px 1rem 0px 1rem;
+    font-weight:400;
+    margin: 1rem 0 0 0;
+}
+.location{
+    color: var(--Green)
+}
+.social-links{
+    padding: 0;
+    margin: auto ;
+    width: 85%;
+}
+.social-links ul{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    list-style:none;
+    justify-content:center; 
+    /* justify-content:space-evenly; */
+    padding: 0;
+    margin: 0  ;
+    width: 100%;
+}
+.social-links  li{
+    display:inline-flex;
+    background-color:var(--Grey-700);
+    border-radius:10px;
+    /* align-items:center; */
+    justify-content:center; 
+
+
+
+}
+.social-links ul li a{
+        color: var(--White);
+        text-decoration:none;
+        display: block;
+        padding: 0.5rem 1rem;
+        font-family: 'Inter-SemiBold';
+        padding: 0.75rem;
+        align-items:center;
+        justify-content:center; 
+}
+.social-links ul li:hover{
+    background-color:var(--Green);
+    color:var(--Grey-700);
+    border-radius:10px;
+    cursor: pointer ;
+    /* cursor: var(--Grey-900)  */
+
+}
+.social-links ul li a:hover{
+    color:var(--Grey-700);
+
+}
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+    display:none;/* to hidw the footer section to avoid the gap and the margine related to gap */
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+.attribution a:hover{
+    color:var(--Grey-700);
+    background-color:var(--Green);
+    border-radius:10px;
+}
